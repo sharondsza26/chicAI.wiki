@@ -31,28 +31,42 @@ ChicAI is designed to enable users to have their dream wardrobe and solve the ag
 ***
 
 # Team Members
-<table style="width:100%; border-collapse: collapse;">
+<table style="width="100%" border-collapse: collapse;">
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProfileImages/dylan.jpg" width="200" height="350" style="object-fit: cover;">
-      <br />Dylan Pereira<br>(<a href="mailto:dp46052n@pace.edu">dp46052n@pace.edu </a>)<br />Full Stack Developer<br>
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProfileImages/team-image.png" height="400">
     </td>
-    <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProfileImages/sharon.JPG" width="200" height="350" style="object-fit: cover;">
-      <br />Sharon Dsouza<br />(<a href="mailto:sd37385n@pace.edu">sd37385n@pace.edu</a>)<br />Team Lead/Full Stack Developer<br>
+    <td style="padding: 5px;">
+      We are a passionate team of innovators, designers, and developers dedicated <br /> to building solutions that make day-to-day problems effortless. <br /> 
+      The Team (from left to right): <br />
+      <br/><strong>Farham Khademi</strong> <i> <a href="https://www.linkedin.com/in/farham-khademi-3895a61a4/" target="_ "> LinkedIn </a> </i> <br />
+      Full Stack Developer <br />
+      <a href="mailto:farham.khademi2@gmail.com">farham.khademi2@gmail.com </a> <br />
+      <br /><strong>Sharon Dsouza</strong> <i> <a href="https://www.linkedin.com/in/sharondsouza26/" target="_ "> LinkedIn </a> </i> <br />
+      Team Lead/Full Stack Developer<br />
+      <a href="mailto:sharondsouza26@gmail.com">sharondsouza26@gmail.com </a><br />
+      <br /><strong>Dylan Pereira</strong> <i> <a href="https://www.linkedin.com/in/thedylanpereira/" target="_ "> LinkedIn </a> </i> <br />
+      Full Stack Developer<br />
+      <a href="mailto:dylan.10293@gmail.com">dylan.10293@gmail.com </a><br />
     </td>
-    <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProfileImages/farham.png" width="200" height="300" style="object-fit: cover;">
-      <br />Farham Khademi<br />(<a href="mailto:fk61462n@pace.edu">fk61462n@pace.edu</a>)<br />Full Stack Developer<br>
-    </td>
+    
   </tr>
 </table>
 
 ***
 
 # Project Design
-## Brainstorming Design
-<img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/Designs/brainstorm.png" width="600" height="400">
+## Product MVP Images
+<table style="width:100%; border-collapse: collapse;">
+  <tr>
+    <td align="center" valign="center" style="padding: 5px;">
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/Designs/product-image1.png" height="400" style="object-fit: cover;">
+    </td>
+    <td align="center" valign="center" style="padding: 5px;">
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/Designs/product-image2.png" height="400" style="object-fit: cover;">
+    </td>
+  </tr>
+</table>
 
 # Languages and Tools
 ## Components
