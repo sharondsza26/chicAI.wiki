@@ -99,7 +99,6 @@ ChicAI is designed to enable users to have their dream wardrobe and solve the ag
   </tr>
 </table>
 
-## Algorithms
 ## Databases
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -146,9 +145,7 @@ An AI-driven smart wardrobe app designed to simplify outfit selection and elevat
 
 [Press Release as PDF](https://github.com/sharondsza26/chicAI/blob/main//Users/sharondsouza/chicAI/Documents/PressRelease/PressRelease-ChicAI.pdf) | <a id="raw-url" href="https://github.com/sharondsza26/chicAI/blob/main/Documents/PressRelease/PressRelease-ChicAI.docx">Download Product Press Release as Word Document</a>
 
-***
-
-# System Design
+## System Design
 
 [System Design as PDF](https://github.com/sharondsza26/chicAI/blob/main/Documents/SysytemDesign/SystemDesign.pdf)
 
@@ -159,8 +156,6 @@ An AI-driven smart wardrobe app designed to simplify outfit selection and elevat
 ***
 
 # CS691 - Sprint Deliverables
-
-***
 
 ## Presentations
 
