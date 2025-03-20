@@ -1,4 +1,4 @@
-# ChicAI Wiki
+# ChicAI- Smart Wardrobe App
 # Project Description
 Imagine never having to think about picking an outfit while running late again. Introducing
 ChicAI, a smart wardrobe app designed to simplify your mornings and elevate your fashion
