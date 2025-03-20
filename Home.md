@@ -66,19 +66,19 @@ ChicAI is designed to enable users to have their dream wardrobe and solve the ag
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/js.png" title="JS" alt="JS" width="70" height="70"/>
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/js.png" title="JS" alt="JS" height="70"/>
       <br />JavaScript
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/react.png" title="React" alt="React" width="70" height="70"/>
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/react.png" title="React" alt="React" height="70"/>
       <br />React
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/openai.png" title="OpenAi API" alt="OpenAI" CSS" width="70" height="70"/>
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/openai.png" title="OpenAi API" alt="OpenAI" CSS" height="70"/>
       <br />OpenAI API
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/node.png" title="NodeJS" alt=NodeJS" width="70" height="70"/>
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/node.png" title="NodeJS" alt=NodeJS" height="70"/>
       <br />NodeJS
     </td>
     
@@ -90,7 +90,7 @@ ChicAI is designed to enable users to have their dream wardrobe and solve the ag
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/mongo.png" title="MongoDB" alt="Firebase" width="70" height="70"/>
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/mongo.png" title="MongoDB" alt="Firebase" height="70"/>
       <br />MongoDB
     </td>
   </tr>
@@ -100,23 +100,23 @@ ChicAI is designed to enable users to have their dream wardrobe and solve the ag
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/slack.png" height="70" width="70"/>
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/slack.png" height="70"/>
       <br />Slack
     </td> 
     <td align="center" valign="center">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/vscode.png" title="VSCode" alt="VSCode" width="70" height="70"/>
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/vscode.png" title="VSCode" alt="VSCode" height="70"/>
       <br />VSCode
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/github.jpg" title="VSCode" alt="GitHub" width="70" height="70" />
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/github.jpg" title="VSCode" alt="GitHub" height="70" />
       <br />GitHub
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/jira.png" title="Jira" alt="Jira" width="70" height="70" />
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/jira.png" title="Jira" alt="Jira" height="70" />
       <br />Jira
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/figma.jpg" title="Figma" alt="Figma" width="70" height="70" />
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProgrammingLanguages/figma.jpg" title="Figma" alt="Figma" height="70" />
       <br />Figma
     </td>
   </tr>
@@ -152,7 +152,7 @@ An AI-driven smart wardrobe app designed to simplify outfit selection and elevat
 
 ### Final Sprint
 
-3. [Deliverable Presentation]
+3. Deliverable Presentation
 <br />3a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/sharondsza26/chicAI/blob/main/Documents/PPT/ChicAI.pdf)
 <br />3b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/sharondsza26/chicAI/blob/main/Documents/PPT/ChicAI.pptx)
 
