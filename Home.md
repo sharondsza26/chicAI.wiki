@@ -60,10 +60,10 @@ ChicAI is designed to enable users to have their dream wardrobe and solve the ag
 <table style="width:100%; border-collapse: collapse;">
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/Designs/product-image1.png" height="400" style="object-fit: cover;">
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/Designs/product-image1.png" height="450" style="object-fit: cover;">
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/Designs/product-image2.png" height="400" style="object-fit: cover;">
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/Designs/product-image2.png" height="450" style="object-fit: cover;">
     </td>
   </tr>
 </table>
@@ -146,11 +146,13 @@ An AI-driven smart wardrobe app designed to simplify outfit selection and elevat
 
 [Press Release as PDF](https://github.com/sharondsza26/chicAI/blob/main//Users/sharondsouza/chicAI/Documents/PressRelease/PressRelease-ChicAI.pdf) | <a id="raw-url" href="https://github.com/sharondsza26/chicAI/blob/main/Documents/PressRelease/PressRelease-ChicAI.docx">Download Product Press Release as Word Document</a>
 
+***
+
 # System Design
 
 [System Design as PDF](https://github.com/sharondsza26/chicAI/blob/main/Documents/SysytemDesign/SystemDesign.pdf)
 
-### API Documentation
+## API Documentation
 
 [API Documentation as PDF](https://github.com/sharondsza26/chicAI/blob/main/Documents/APIDocumentation/API-doc.pdf)
 
@@ -161,8 +163,6 @@ An AI-driven smart wardrobe app designed to simplify outfit selection and elevat
 ***
 
 ## Presentations
-
-***
 
 ### Final Sprint
 
