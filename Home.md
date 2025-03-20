@@ -185,6 +185,4 @@ An AI-driven smart wardrobe app designed to simplify outfit selection and elevat
 
 ## Product User Stories and Acceptance Criteria
 
-## User Stories and Acceptance Criteria Sprints
-
 [View User Stories as PDF](https://github.com/sharondsza26/chicAI/blob/main/Documents/UserStories/UserStories.pdf)
