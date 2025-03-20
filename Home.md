@@ -60,10 +60,10 @@ ChicAI is designed to enable users to have their dream wardrobe and solve the ag
 <table style="width:100%; border-collapse: collapse;">
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/Designs/product-image1.png" style="object-fit: cover;">
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/Designs/product-image1.png" height="400" style="object-fit: cover;">
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/Designs/product-image2.png" style="object-fit: cover;">
+      <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/Designs/product-image2.png" height="400" style="object-fit: cover;">
     </td>
   </tr>
 </table>
