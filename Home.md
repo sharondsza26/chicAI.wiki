@@ -37,8 +37,7 @@ ChicAI is designed to enable users to have their dream wardrobe and solve the ag
       <img src="https://github.com/sharondsza26/chicAI/blob/main/Documents/Images/ProfileImages/team-image.png" height="400">
     </td>
     <td style="padding: 5px;">
-      We are a passionate team of innovators, designers, and developers dedicated to 
-building solutions that make day-to-day problems effortless. <br /> 
+      We are a passionate team of innovators, designers, and developers dedicated to <br />building solutions that make day-to-day problems effortless. <br /> 
       The Team (from left to right): <br />
       <br/><strong>Farham Khademi</strong> <i> <a href="https://www.linkedin.com/in/farham-khademi-3895a61a4/" target="_ "> LinkedIn </a> </i> <br />
       Full Stack Developer <br />
